@@ -25,12 +25,12 @@ const dancingScript = Dancing_Script({
   display: 'swap',
 })
 
-const siteUrl = 'https://v0-dance-studio-prototype-latin-lov.vercel.app'
+const siteUrl = 'https://v0-dance-studio-turin-dance-prototy.vercel.app'
 const siteName = brand.name
-const siteTitle = 'Latin Lovers Dance | Scuola di Ballo Latino'
+const siteTitle = 'Asd Turin Dance Academy 2.0 | Scuola di Danza'
 const siteDescription =
-  'Latin Lovers Dance e una scuola di ballo latino con corsi di Salsa Cubana, Bachata e Kizomba in un ambiente coinvolgente e dinamico.'
-const ogImage = `${siteUrl}/latinlovers/og.jpg`
+  'Asd Turin Dance Academy 2.0 e una scuola di danza a Torino con corsi per bambini, ragazzi e adulti in un ambiente accogliente e professionale.'
+const ogImage = `${siteUrl}/turin danza2.0/og.jpg`
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -41,13 +41,13 @@ export const metadata: Metadata = {
   },
   description: siteDescription,
   keywords: [
-    'Latin Lovers Dance',
-    'ballo latino',
-    'Salsa Cubana',
-    'Bachata',
-    'Kizomba',
-    'scuola di danza latina',
-    'Montoro',
+    'Asd Turin Dance Academy 2.0',
+    'Turin Dance Academy 2.0',
+    'scuola di danza Torino',
+    'hip hop Torino',
+    'street dance Torino',
+    'tango argentino Torino',
+    'Torino',
   ],
   authors: [{ name: siteName }],
   creator: siteName,
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
         secureUrl: ogImage,
         width: 1200,
         height: 630,
-        alt: 'Latin Lovers Dance - Scuola di Ballo Latino',
+        alt: 'Asd Turin Dance Academy 2.0 - Scuola di Danza',
         type: 'image/jpeg',
       },
     ],
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: ogImage,
-        alt: 'Latin Lovers Dance - Scuola di Ballo Latino',
+        alt: 'Asd Turin Dance Academy 2.0 - Scuola di Danza',
       },
     ],
   },
